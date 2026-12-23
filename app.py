@@ -64,6 +64,36 @@ st.markdown("""
         font-size: 23px;
         font-weight: bold;
     }
+
+/* Warna teks utama */
+.stApp,
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp div,
+.stMarkdown,
+.stMarkdown p {
+    color: #333333;
+}
+
+/* Judul tetap hijau tua */
+h1, h2, h3, .judul {
+    color: #276749 !important;
+}
+
+/* Deskripsi */
+.deskripsi {
+    color: #444444 !important;
+}
+
+/* Teks input dan pilihan */
+.stTextInput input,
+.stSelectbox div,
+.stFileUploader,
+.stRadio label {
+    color: #333333 !important;
+}
+    
 </style>
 """, unsafe_allow_html=True)
 
